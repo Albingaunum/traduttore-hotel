@@ -1,0 +1,34 @@
+[cfr]
+iterations = 100000
+threads = 8
+save_every = 10000
+
+[simulation]
+starting_stacks = [10.0, 10.0]
+blinds = [0.5, 1.0]
+hands_to_simulate = 10000
+
+[web]
+port = 3000
+update_interval_ms = 100
+
+[training]
+# Stack sizes to train (in BB)
+stack_sizes = [5, 8, 10, 12, 15, 20]
+
+# CFR variants
+use_cfr_plus = false
+use_linear_cfr = false
+
+# Performance
+use_multithreading = true
+num_threads = 8
+
+[output]
+# Save strategies automatically
+auto_save = true
+save_directory = "./strategies"
+
+# Logging
+verbose = true
+log_every_n_iterations = 1000
