@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Poker Solver Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎮 Poker Solver Dashboard</h1>
+            <p class="subtitle">Real-time CFR Training & Bot Battle Visualization</p>
+        </header>
+
+        <div class="dashboard">
+            <!-- Stats Panel -->
+            <div class="panel stats-panel">
+                <h2>📊 Bot Performance</h2>
+                <div id="stats-content" class="stats-grid">
+                    <div class="stat-card">
+                        <h3 id="player1-name">Player 1</h3>
+                        <p class="stat-value" id="player1-stack">-</p>
+                        <p class="stat-label">Stack (BB)</p>
+                        <p class="stat-wins" id="player1-wins">- wins</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3 id="player2-name">Player 2</h3>
+                        <p class="stat-value" id="player2-stack">-</p>
+                        <p class="stat-label">Stack (BB)</p>
+                        <p class="stat-wins" id="player2-wins">- wins</p>
+                    </div>
+                    <div class="stat-card full-width">
+                        <h3>Total Hands</h3>
+                        <p class="stat-value large" id="total-hands">0</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hand History -->
+            <div class="panel hand-history-panel">
+                <h2>🎴 Recent Hands</h2>
+                <div id="hands-list" class="hands-container">
+                    <p class="empty-state">No hands played yet...</p>
+                </div>
+            </div>
+
+            <!-- Win Rate Chart -->
+            <div class="panel chart-panel">
+                <h2>📈 Win Rate Over Time</h2>
+                <canvas id="winrate-chart"></canvas>
+            </div>
+
+            <!-- Strategy Heatmap (Placeholder) -->
+            <div class="panel heatmap-panel">
+                <h2>🔥 Push/Fold Strategy Heatmap</h2>
+                <div class="heatmap-placeholder">
+                    <p>Strategy visualization coming soon...</p>
+                    <p class="hint">Will show push/fold frequencies for each starting hand</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
